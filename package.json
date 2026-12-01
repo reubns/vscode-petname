@@ -74,10 +74,10 @@
   "devDependencies": {
     "@antfu/eslint-config": "9.5.1",
     "@types/fs-extra": "11.0.4",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "@types/vscode": "1.146.0",
     "bumpp": "11.1.0",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "esno": "4.8.0",
     "fs-extra": "11.4.1",
     "tsup": "8.5.1",
