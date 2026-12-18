@@ -72,7 +72,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "9.5.1",
+    "@antfu/eslint-config": "10.0.0",
     "@types/fs-extra": "11.0.4",
     "@types/node": "24.19.2",
     "@types/vscode": "1.146.0",
